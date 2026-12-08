@@ -1,0 +1,87 @@
+E702 Multiple statements on one line (semicolon)
+   --> tests/test_platform.py:335:23
+    |
+333 | def test_file_count_limit(tmp_path,monkeypatch):
+334 |     monkeypatch.setattr(ar,"COUNT",1)
+335 |     p=tmp_path/"x.zip";p.write_bytes(zipdata([("a.md","a"),("b.md","b")]))
+    |                       ^
+336 |     with pytest.raises(ValueError,match="count"):ar.unpack(p,tmp_path/"work")
+337 |     src=tmp_path/"src";src.mkdir()
+    |
+
+E701 Multiple statements on one line (colon)
+   --> tests/test_platform.py:336:49
+    |
+334 |     monkeypatch.setattr(ar,"COUNT",1)
+335 |     p=tmp_path/"x.zip";p.write_bytes(zipdata([("a.md","a"),("b.md","b")]))
+336 |     with pytest.raises(ValueError,match="count"):ar.unpack(p,tmp_path/"work")
+    |                                                 ^
+337 |     src=tmp_path/"src";src.mkdir()
+338 |     for name in ("a.md","b.md"):(src/name).write_text("demo")
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> tests/test_platform.py:337:23
+    |
+335 |     p=tmp_path/"x.zip";p.write_bytes(zipdata([("a.md","a"),("b.md","b")]))
+336 |     with pytest.raises(ValueError,match="count"):ar.unpack(p,tmp_path/"work")
+337 |     src=tmp_path/"src";src.mkdir()
+    |                       ^
+338 |     for name in ("a.md","b.md"):(src/name).write_text("demo")
+339 |     with pytest.raises(ValueError,match="limits"):ar.snapshot(src,tmp_path/"out")
+    |
+
+E701 Multiple statements on one line (colon)
+   --> tests/test_platform.py:338:32
+    |
+336 |     with pytest.raises(ValueError,match="count"):ar.unpack(p,tmp_path/"work")
+337 |     src=tmp_path/"src";src.mkdir()
+338 |     for name in ("a.md","b.md"):(src/name).write_text("demo")
+    |                                ^
+339 |     with pytest.raises(ValueError,match="limits"):ar.snapshot(src,tmp_path/"out")
+340 |     assert not list((tmp_path/"out").iterdir())
+    |
+
+E701 Multiple statements on one line (colon)
+   --> tests/test_platform.py:339:50
+    |
+337 |     src=tmp_path/"src";src.mkdir()
+338 |     for name in ("a.md","b.md"):(src/name).write_text("demo")
+339 |     with pytest.raises(ValueError,match="limits"):ar.snapshot(src,tmp_path/"out")
+    |                                                  ^
+340 |     assert not list((tmp_path/"out").iterdir())
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> tests/test_platform.py:343:24
+    |
+342 | def test_snapshot_link_rejected(tmp_path):
+343 |     root=tmp_path/"src";root.mkdir()
+    |                        ^
+344 |     (tmp_path/"text.md").write_text("test")
+345 |     (root/"linked.md").symlink_to(tmp_path/"text.md")
+    |
+
+E701 Multiple statements on one line (colon)
+   --> tests/test_platform.py:346:48
+    |
+344 |     (tmp_path/"text.md").write_text("test")
+345 |     (root/"linked.md").symlink_to(tmp_path/"text.md")
+346 |     with pytest.raises(ValueError,match="link"):ar.snapshot(root,tmp_path/"out")
+    |                                                ^
+347 |
+348 | def test_broken_zip(client):
+    |
+
+E702 Multiple statements on one line (semicolon)
+   --> tests/test_platform.py:388:46
+    |
+386 |     monkeypatch.setattr(providers,"live",simulated_response)
+387 |     monkeypatch.delenv("FORGE_TEST_IMAGE",raising=False)
+388 |     u=create(client,upload=False,mode="live");client.post(u+"/start")
+    |                                              ^
+389 |     p=wait(client,u,["BLOCKED"])
+390 |     assert p["step"]==4 and "NOT RUN" in p["error"]
+    |
+
+Found 9 errors (1 fixed, 8 remaining).

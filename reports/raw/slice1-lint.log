@@ -1,0 +1,4 @@
+Mode: Static check
+Command: .venv/bin/ruff check forge/core.py forge/engine.py forge/store.py forge/web.py tests/test_core.py
+All checks passed!
+Exit code: 0

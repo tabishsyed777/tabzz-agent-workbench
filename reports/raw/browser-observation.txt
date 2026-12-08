@@ -1,0 +1,4 @@
+Interactive local browser observation on the production build. The browser opened the dashboard, authenticated against a temporary local test instance, rendered the workbench and submitted the Scheduler verification brief with the repair fixture selected. No ZIP was uploaded in this browser run.
+Observed during processing: RUNNING; 4 / 6 stages; 0 repairs; Testing engineer RUNNING.
+Observed after the repair: AWAITING APPROVAL; 6 / 6 stages; 1 repairs; Approve delivery button; final independent review snapshot saved.
+Approval, ZIP upload and downloaded ZIP contents were exercised separately through HTTP. The standalone Playwright process terminated during browser launch. See e2e-1.log and e2e-2.log.

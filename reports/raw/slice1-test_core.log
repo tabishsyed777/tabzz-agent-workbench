@@ -1,0 +1,23 @@
+Mode: Simulation + Live-labelled metadata only
+Command: .venv/bin/python -m pytest -v tests/test_core.py
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /workspace/ClaudeForge/.venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /workspace/ClaudeForge
+configfile: pyproject.toml
+plugins: cov-7.1.0, hypothesis-6.170.33, platformdirs-4.14.9, anyio-4.16.0
+collecting ... collected 9 items
+
+tests/test_core.py::test_crud_and_restart PASSED                         [ 11%]
+tests/test_core.py::test_integrity_and_validation PASSED                 [ 22%]
+tests/test_core.py::test_deleted_default_worker_stays_deleted PASSED     [ 33%]
+tests/test_core.py::test_migration_preserves_legacy_and_indexes_new_archives PASSED [ 44%]
+tests/test_core.py::test_failed_migration_rolls_back PASSED              [ 55%]
+tests/test_core.py::test_future_database_rejected PASSED                 [ 66%]
+tests/test_core.py::test_records_label_project_mode_without_starting_workers[simulation] PASSED [ 77%]
+tests/test_core.py::test_records_label_project_mode_without_starting_workers[live] PASSED [ 88%]
+tests/test_core.py::test_missing_worker_reports_failure_before_activity PASSED [100%]
+
+============================== 9 passed in 3.06s ===============================
+Exit code: 0

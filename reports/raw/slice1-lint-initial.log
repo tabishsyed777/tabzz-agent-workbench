@@ -1,0 +1,22 @@
+Mode: Static check
+Command: .venv/bin/ruff check forge/core.py forge/engine.py forge/store.py forge/web.py tests/test_core.py
+I001 [*] Import block is un-sorted or un-formatted
+   --> tests/test_core.py:236:5
+    |
+235 |   def test_missing_worker_reports_failure_before_activity(client):
+236 | /     import asyncio
+237 | |     from forge import engine
+    | |____________________________^
+238 |
+239 |       p = project(client)
+    |
+help: Organize imports
+    |
+236 |     import asyncio
+237 +
+238 |     from forge import engine
+    |
+
+Found 1 error.
+[*] 1 fixable with `--fix`.
+Exit code: 1

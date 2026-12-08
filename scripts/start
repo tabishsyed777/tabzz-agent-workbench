@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+export FORGE_DATA="${FORGE_DATA:-$HOME/.claudeforge}"
+umask 077
+mkdir -p "$FORGE_DATA"
+uv sync --locked --no-dev
+if [ ! -f frontend/dist/index.html ]; then
+  (cd frontend && npm ci && npm run build)
+fi
+export FORGE_LOCAL_DASHBOARD=1
+echo "Dashboard: http://127.0.0.1:8765"
+exec .venv/bin/uvicorn forge.web:app --no-proxy-headers --host 127.0.0.1 --port 8765

@@ -1,0 +1,2 @@
+forge/web.py:21: error: Need type annotation for "tasks" (hint: "tasks: set[<type>] = ...")  [var-annotated]
+Found 1 error in 1 file (checked 8 source files)

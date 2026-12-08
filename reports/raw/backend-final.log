@@ -1,0 +1,27 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/local/Documents/Codex/2026-12-08/new-chat-5/ClaudeForge
+configfile: pyproject.toml
+plugins: cov-7.1.0, platformdirs-4.14.9, hypothesis-6.170.33, anyio-4.16.0
+collected 28 items
+
+tests/test_platform.py ............................                      [100%]
+
+- generated xml file: /Users/local/Documents/Codex/2026-12-08/new-chat-5/ClaudeForge/reports/unit.xml -
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.16-final-0 _______________
+
+Name                      Stmts   Miss  Cover   Missing
+-------------------------------------------------------
+forge/__init__.py             0      0   100%
+forge/archive.py             80      6    92%   87, 105, 111, 124, 131, 136
+forge/engine.py             136     16    88%   23, 52-53, 55, 101, 169-181, 187-189, 198
+forge/providers.py           73     19    74%   40-46, 102-118, 124, 126, 134, 137, 152
+forge/sandbox.py             38     26    32%   27-87
+forge/store.py               41      1    98%   44
+forge/trusted_checks.py      19     19     0%   3-38
+forge/web.py                225     35    84%   47, 77, 102, 108, 122, 124, 130, 214, 244-261, 277, 306-312, 324, 330-337
+-------------------------------------------------------
+TOTAL                       612    122    80%
+Coverage JSON written to file reports/coverage.json
+============================== 28 passed in 4.92s ==============================

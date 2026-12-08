@@ -1,0 +1,14 @@
+CPython 3.12 sqlite3 | HTTP 200 | documented term 'complete_statement' present: True | https://docs.python.org/3.12/library/sqlite3.html
+SQLite foreign keys | HTTP 200 | documented term 'foreign key' present: True | https://sqlite.org/foreignkeys.html
+SQLite triggers | HTTP 200 | documented term 'AFTER INSERT' present: True | https://sqlite.org/lang_createtrigger.html
+SQLite RETURNING | HTTP 200 | documented term 'returning' present: True | https://sqlite.org/lang_returning.html
+SQLite schema version | HTTP 200 | documented term 'user_version' present: True | https://sqlite.org/pragma.html
+FastAPI routers | HTTP 200 | documented term 'include_router' present: True | https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/bigger-applications.md
+FastAPI response models | HTTP 200 | documented term 'response_model' present: True | https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/response-model.md
+FastAPI path constraints | HTTP 200 | documented term 'Path' present: True | https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/path-params-numeric-validations.md
+FastAPI test client | HTTP 200 | documented term 'TestClient' present: True | https://raw.githubusercontent.com/fastapi/fastapi/master/docs/en/docs/tutorial/testing.md
+Pydantic models | HTTP 200 | documented term 'BaseModel' present: True | https://raw.githubusercontent.com/pydantic/pydantic/main/docs/concepts/models.md
+Pydantic fields | HTTP 200 | documented term 'Field' present: True | https://raw.githubusercontent.com/pydantic/pydantic/main/docs/concepts/fields.md
+pytest usage | HTTP 200 | documented term 'pytest' present: True | https://raw.githubusercontent.com/pytest-dev/pytest/main/doc/en/how-to/usage.rst
+Ruff CLI | HTTP 200 | documented term 'ruff check' present: True | https://raw.githubusercontent.com/astral-sh/ruff/main/docs/configuration.md
+uv lockfile | HTTP 200 | documented term '--locked' present: True | https://raw.githubusercontent.com/astral-sh/uv/main/docs/concepts/projects/sync.md

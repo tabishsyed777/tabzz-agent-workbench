@@ -1,0 +1,35 @@
+
+> claudeforge-console@0.1.0 coverage
+> vitest run --coverage --coverage.reporter=json-summary --coverage.reporter=text --reporter=default --reporter=junit --outputFile.junit=../reports/frontend.xml
+
+
+ RUN  v5.1.2 /Users/local/Documents/Codex/2026-12-08/new-chat-5/ClaudeForge/frontend
+      Coverage enabled with v8
+
+ ✓ src/main.test.tsx (4 tests) 184ms
+
+ Test Files  1 passed (1)
+      Tests  4 passed (4)
+   Start at  13:22:46
+   Duration  882ms (environment 53%, tests 27%, import 15%, worker 4%, transform 2%)
+
+JUNIT report written to /Users/local/Documents/Codex/2026-12-08/new-chat-5/ClaudeForge/reports/frontend.xml
+ % Coverage report from v8
+-----------|---------|----------|---------|---------|-------------------------
+File       | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s       
+-----------|---------|----------|---------|---------|-------------------------
+All files  |   79.06 |    79.16 |      80 |   85.21 |                         
+ main.tsx  |   79.06 |    79.16 |      80 |   85.21 | 137-145,169,191,424-431 
+-----------|---------|----------|---------|---------|-------------------------
+
+=============================== Coverage summary ===============================
+Statements   : 79.06% ( 102/129 )
+Branches     : 79.16% ( 76/96 )
+Functions    : 80% ( 40/50 )
+Lines        : 85.21% ( 98/115 )
+================================================================================
+npm notice
+npm notice New major version of npm available! 11.20.0 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

@@ -1,0 +1,303 @@
+I001 [*] Import block is un-sorted or un-formatted
+  --> forge/archive.py:3:1
+   |
+ 1 |   """Bounded UTF-8 source snapshots. Only fresh directories receive extracted files."""
+ 2 |
+ 3 | / from pathlib import Path
+ 4 | | import hashlib
+ 5 | | import json
+ 6 | | import os
+ 7 | | import re
+ 8 | | import stat
+ 9 | | import unicodedata
+10 | | from uuid import uuid4
+11 | | from zipfile import ZipFile, ZIP_DEFLATED, BadZipFile
+   | |_____________________________________________________^
+12 |
+13 |   LIMIT = 12 * 1024 * 1024
+   |
+help: Organize imports
+   |
+2  |
+   - from pathlib import Path
+3  | import hashlib
+--------------------------------------------------------------------------------
+8  | import unicodedata
+9  + from pathlib import Path
+10 | from uuid import uuid4
+   - from zipfile import ZipFile, ZIP_DEFLATED, BadZipFile
+11 + from zipfile import ZIP_DEFLATED, BadZipFile, ZipFile
+12 |
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> forge/engine.py:1:1
+   |
+ 1 | / import asyncio
+ 2 | | import sys
+ 3 | | from pathlib import Path
+ 4 | | from xml.etree import ElementTree as ET
+ 5 | | import json
+ 6 | | from time import monotonic
+ 7 | | from uuid import uuid4
+ 8 | | from anthropic import APIError
+ 9 | | from . import sandbox
+10 | | from . import store as s, archive as ar, providers as pr
+   | |________________________________________________________^
+help: Organize imports
+   |
+1  | import asyncio
+2  + import json
+3  | import sys
+4  | from pathlib import Path
+   - from xml.etree import ElementTree as ET
+   - import json
+5  | from time import monotonic
+6  | from uuid import uuid4
+7  + from xml.etree import ElementTree as ET
+8  +
+9  | from anthropic import APIError
+10 +
+11 + from . import archive as ar
+12 + from . import providers as pr
+13 | from . import sandbox
+   - from . import store as s, archive as ar, providers as pr
+14 + from . import store as s
+15 |
+   |
+
+BLE001 Do not catch blind exception: `Exception`
+   --> forge/engine.py:245:16
+    |
+243 |                     return
+244 |             await asyncio.sleep(0)
+245 |         except Exception as exc:
+    |                ^^^^^^^^^
+246 |             msg = (
+247 |                 f"Provider error ({getattr(exc, 'status_code', type(exc).__name__)})"
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> forge/providers.py:1:1
+   |
+ 1 | / import json
+ 2 | | import os
+ 3 | | from pathlib import Path
+ 4 | | from typing import Literal
+ 5 | | import keyring
+ 6 | | from anthropic import AsyncAnthropic
+ 7 | | from pydantic import BaseModel, Field
+ 8 | | from . import archive, store
+   | |____________________________^
+ 9 |
+10 |   OUTPUTS = [
+   |
+help: Organize imports
+   |
+4  | from typing import Literal
+5  +
+6  | import keyring
+7  | from anthropic import AsyncAnthropic
+8  | from pydantic import BaseModel, Field
+9  +
+10 | from . import archive, store
+   |
+
+RUF017 Avoid quadratic list summation
+   --> forge/providers.py:135:20
+    |
+133 |         ):
+134 |             raise ValueError("Existing tests are immutable")
+135 |         if name in sum(OUTPUTS[:stage], []) or name.startswith("forge_evidence/"):
+    |                    ^^^^^^^^^^^^^^^^^^^^^^^^
+136 |             raise ValueError("Prior report or evidence is protected")
+137 |         if name.endswith(".json"):
+    |
+help: Replace with `functools.reduce`
+    |
+8   | from . import archive, store
+9   + import functools
+10  + import operator
+11  |
+--------------------------------------------------------------------------------
+136 |             raise ValueError("Existing tests are immutable")
+    -         if name in sum(OUTPUTS[:stage], []) or name.startswith("forge_evidence/"):
+137 +         if name in functools.reduce(operator.iadd, OUTPUTS[:stage], []) or name.startswith("forge_evidence/"):
+138 |             raise ValueError("Prior report or evidence is protected")
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+I001 [*] Import block is un-sorted or un-formatted
+ --> forge/store.py:1:1
+  |
+1 | / import sqlite3
+2 | | import os
+3 | | import json
+4 | | from contextlib import contextmanager
+5 | | from pathlib import Path
+  | |________________________^
+6 |
+7 |   ROOT = Path(os.environ.get("FORGE_DATA", Path.home() / ".claudeforge"))
+  |
+help: Organize imports
+  |
+1 + import json
+2 + import os
+3 | import sqlite3
+  - import os
+  - import json
+4 | from contextlib import contextmanager
+  |
+
+F401 [*] `json` imported but unused
+ --> forge/store.py:3:8
+  |
+1 | import sqlite3
+2 | import os
+3 | import json
+  |        ^^^^
+4 | from contextlib import contextmanager
+5 | from pathlib import Path
+  |
+help: Remove unused import: `json`
+  |
+2 | import os
+  - import json
+3 | from contextlib import contextmanager
+  |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> forge/web.py:1:1
+   |
+ 1 | / import asyncio
+ 2 | | from contextlib import asynccontextmanager
+ 3 | | import fcntl
+ 4 | | import hmac
+ 5 | | import json
+ 6 | | import os
+ 7 | | from pathlib import Path
+ 8 | | import secrets
+ 9 | | from tempfile import TemporaryDirectory
+10 | | from typing import Annotated, Literal
+11 | | from uuid import UUID, uuid4
+12 | | import keyring
+13 | | from anthropic import AsyncAnthropic, APIError
+14 | | from fastapi import FastAPI, Form, UploadFile, HTTPException, Request
+15 | | from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
+16 | | from fastapi.staticfiles import StaticFiles
+17 | | from starlette.middleware.trustedhost import TrustedHostMiddleware
+18 | | from pydantic import BaseModel, Field
+19 | | from . import archive as ar, store as s, engine, providers as pr
+   | |________________________________________________________________^
+20 |
+21 |   tasks = set()
+   |
+help: Organize imports
+   |
+1  | import asyncio
+   - from contextlib import asynccontextmanager
+2  | import fcntl
+3  | import hmac
+4  | import json
+5  | import os
+   - from pathlib import Path
+6  | import secrets
+7  + from contextlib import asynccontextmanager
+8  + from pathlib import Path
+9  | from tempfile import TemporaryDirectory
+10 | from typing import Annotated, Literal
+11 | from uuid import UUID, uuid4
+12 +
+13 | import keyring
+   - from anthropic import AsyncAnthropic, APIError
+   - from fastapi import FastAPI, Form, UploadFile, HTTPException, Request
+14 + from anthropic import APIError, AsyncAnthropic
+15 + from fastapi import FastAPI, Form, HTTPException, Request, UploadFile
+16 | from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
+17 | from fastapi.staticfiles import StaticFiles
+18 + from pydantic import BaseModel, Field
+19 | from starlette.middleware.trustedhost import TrustedHostMiddleware
+   - from pydantic import BaseModel, Field
+   - from . import archive as ar, store as s, engine, providers as pr
+20 |
+21 + from . import archive as ar
+22 + from . import engine
+23 + from . import providers as pr
+24 + from . import store as s
+25 +
+26 | tasks = set()
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> scripts/e2e.py:3:1
+   |
+ 1 |   """Exercise the production React build through a real server using Chromium."""
+ 2 |
+ 3 | / import io
+ 4 | | import json
+ 5 | | import os
+ 6 | | from pathlib import Path
+ 7 | | import socket
+ 8 | | import subprocess
+ 9 | | import sys
+10 | | import tempfile
+11 | | import time
+12 | | from urllib.request import urlopen
+13 | | from zipfile import ZipFile
+14 | | from playwright.sync_api import sync_playwright, expect
+   | |_______________________________________________________^
+15 |
+16 |   ROOT = Path(__file__).resolve().parents[1]
+   |
+help: Organize imports
+   |
+5  | import os
+   - from pathlib import Path
+6  | import socket
+--------------------------------------------------------------------------------
+10 | import time
+11 + from pathlib import Path
+12 | from urllib.request import urlopen
+13 | from zipfile import ZipFile
+   - from playwright.sync_api import sync_playwright, expect
+14 |
+15 + from playwright.sync_api import expect, sync_playwright
+16 +
+17 | ROOT = Path(__file__).resolve().parents[1]
+   |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests/test_platform.py:1:1
+   |
+ 1 | / import io
+ 2 | | import json
+ 3 | | import time
+ 4 | | from zipfile import ZipFile, ZipInfo
+ 5 | | from pathlib import Path
+ 6 | | import pytest
+ 7 | | from hypothesis import given, strategies as st
+ 8 | | from fastapi.testclient import TestClient
+ 9 | | from forge import archive as ar, store, providers
+10 | | from forge.web import app
+   | |_________________________^
+help: Organize imports
+   |
+3  | import time
+4  + from pathlib import Path
+5  | from zipfile import ZipFile, ZipInfo
+   - from pathlib import Path
+6  +
+7  | import pytest
+   - from hypothesis import given, strategies as st
+8  | from fastapi.testclient import TestClient
+   - from forge import archive as ar, store, providers
+9  + from hypothesis import given
+10 + from hypothesis import strategies as st
+11 +
+12 + from forge import archive as ar
+13 + from forge import providers, store
+14 | from forge.web import app
+   |
+
+Found 10 errors.
+[*] 8 fixable with `--fix` (1 unsafe fix available with `--fix --unsafe-fixes`).

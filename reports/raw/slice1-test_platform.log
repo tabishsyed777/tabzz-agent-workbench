@@ -1,0 +1,50 @@
+Mode: Simulation + mocked/disabled Live paths only
+Command: .venv/bin/python -m pytest -v tests/test_platform.py
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /workspace/ClaudeForge/.venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /workspace/ClaudeForge
+configfile: pyproject.toml
+plugins: cov-7.1.0, hypothesis-6.170.33, platformdirs-4.14.9, anyio-4.16.0
+collecting ... collected 36 items
+
+tests/test_platform.py::test_complete_handoffs[standard-0] PASSED        [  2%]
+tests/test_platform.py::test_complete_handoffs[repair-1] PASSED          [  5%]
+tests/test_platform.py::test_cap PASSED                                  [  8%]
+tests/test_platform.py::test_retry PASSED                                [ 11%]
+tests/test_platform.py::test_parallel_and_isolation PASSED               [ 13%]
+tests/test_platform.py::test_recovery PASSED                             [ 16%]
+tests/test_platform.py::test_cancel PASSED                               [ 19%]
+tests/test_platform.py::test_live_disabled PASSED                        [ 22%]
+tests/test_platform.py::test_auth PASSED                                 [ 25%]
+tests/test_platform.py::test_reject_archive[entries0] PASSED             [ 27%]
+tests/test_platform.py::test_reject_archive[entries1] PASSED             [ 30%]
+tests/test_platform.py::test_reject_archive[entries2] PASSED             [ 33%]
+tests/test_platform.py::test_reject_archive[entries3] PASSED             [ 36%]
+tests/test_platform.py::test_reject_archive[entries4] PASSED             [ 38%]
+tests/test_platform.py::test_link PASSED                                 [ 41%]
+tests/test_platform.py::test_checksum PASSED                             [ 44%]
+tests/test_platform.py::test_path_invariant PASSED                       [ 47%]
+tests/test_platform.py::test_snapshot_versions PASSED                    [ 50%]
+tests/test_platform.py::test_reviewer_cannot_write_code PASSED           [ 52%]
+tests/test_platform.py::test_corrupted_delivery PASSED                   [ 55%]
+tests/test_platform.py::test_settings_and_templates PASSED               [ 58%]
+tests/test_platform.py::test_pause_and_duplicate_start PASSED            [ 61%]
+tests/test_platform.py::test_sandbox_unavailable PASSED                  [ 63%]
+tests/test_platform.py::test_verify_missing_data PASSED                  [ 66%]
+tests/test_platform.py::test_disabled_model_lookup_without_credentials PASSED [ 69%]
+tests/test_platform.py::test_template_credential_rejected PASSED         [ 72%]
+tests/test_platform.py::test_existing_tests_protected PASSED             [ 75%]
+tests/test_platform.py::test_bad_model_schema PASSED                     [ 77%]
+tests/test_platform.py::test_trusted_runner_tracebacks PASSED            [ 80%]
+tests/test_platform.py::test_file_count_limit PASSED                     [ 83%]
+tests/test_platform.py::test_snapshot_link_rejected PASSED               [ 86%]
+tests/test_platform.py::test_broken_zip PASSED                           [ 88%]
+tests/test_platform.py::test_mocked_provider_json_and_usage PASSED       [ 91%]
+tests/test_platform.py::test_live_missing_key PASSED                     [ 94%]
+tests/test_platform.py::test_mocked_live_bad_output_stops_after_one_retry PASSED [ 97%]
+tests/test_platform.py::test_mocked_live_blocks_without_sandbox PASSED   [100%]
+
+============================== 36 passed in 6.98s ==============================
+Exit code: 0

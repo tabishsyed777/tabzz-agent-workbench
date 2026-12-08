@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites name="vitest tests" tests="4" failures="0" errors="0" time="0.183692167">
+    <testsuite name="src/main.test.tsx" timestamp="2026-12-08T07:52:47.601Z" hostname="Tabishs-MacBook-Neo.local" tests="4" failures="0" errors="0" skipped="0" time="0.183692167">
+        <testcase classname="src/main.test.tsx" name="displays login feedback on unauthorized access" time="0.062168458">
+        </testcase>
+        <testcase classname="src/main.test.tsx" name="defaults to free simulation and requires explicit live consent" time="0.017062916">
+        </testcase>
+        <testcase classname="src/main.test.tsx" name="inspects final evidence and approves project delivery" time="0.071567459">
+        </testcase>
+        <testcase classname="src/main.test.tsx" name="edits saved worker configuration and role templates" time="0.032028083">
+        </testcase>
+    </testsuite>
+</testsuites>

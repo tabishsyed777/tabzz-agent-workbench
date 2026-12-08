@@ -1,0 +1,528 @@
+{
+  "id": "020784aa-dbdf-4760-b16d-75996dea1c45",
+  "name": "Scheduler",
+  "prompt": "Check a 30-second interval",
+  "mode": "simulation",
+  "state": "COMPLETED",
+  "step": 6,
+  "control": "",
+  "repairs": 1,
+  "cap": 3,
+  "fixture": "repair",
+  "error": "",
+  "seed": "input.zip",
+  "seed_hash": "e1ce34e06935e3f0bab9ffaf99902d59402830a9bf39ee1f34e220bf885386c3",
+  "artifacts": [
+    {
+      "id": 1,
+      "stage": 0,
+      "sha": "552503afb5c02d75a925f4b0901e572bea862a131c51d4cf3792554228553324",
+      "manifest": "{\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}",
+      "created": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 2,
+      "stage": 1,
+      "sha": "40083cd3e4d49ea453abf311f013c5b1b670676a297f1237253cea5893ad6206",
+      "manifest": "{\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"forge_fixture/settings.json\": \"8f62e4719d63ffed7263edabb2190da05634d6d23c0ff5594d517bf6940fa7f8\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}",
+      "created": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 3,
+      "stage": 2,
+      "sha": "474c97e0862b2f12b46d73dd482083d85361f1912263371314d7b0b30269245d",
+      "manifest": "{\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"forge_fixture/settings.json\": \"d23ae010a9c19157b3ba109bb5fe995ebf600a46bf3e167c53784c457b439147\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}",
+      "created": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 4,
+      "stage": 3,
+      "sha": "c9d281e7f86bc9ff1e33f96ce94a104852b541a1dbaa9c11763bc1975bbb3e86",
+      "manifest": "{\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"forge_fixture/settings.json\": \"d23ae010a9c19157b3ba109bb5fe995ebf600a46bf3e167c53784c457b439147\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}",
+      "created": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 5,
+      "stage": 4,
+      "sha": "8b7ac66cd5296e79b804c8bbade6be266e25c4f7c95dddcf4737f41489cb5d45",
+      "manifest": "{\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"TEST_PLAN.md\": \"351fb070ddb84b922bea1ab763f0a86013dce4ebf7224da3a87b5d263ee7514a\", \"forge_evidence/ACCEPTANCE_RESULTS.json\": \"904739a0bf1cab547add60062657201b5c3d6866f3b299de203e0fb8bb808acf\", \"forge_evidence/COVERAGE_REPORT.json\": \"f3c5e858132297eb32d50c8a62e82ce49a0271edfc93f9cc862e482a787d1082\", \"forge_evidence/TEST_REPORT.md\": \"6c8305ee6d6152cbb674802b9edd53c122f6ebfd732c13c7837343ec037e3c05\", \"forge_evidence/TEST_RESULTS.json\": \"3b8aba7e9acad3a96c49060b76c2313a1120ccb69637371071156f81b9cd85f2\", \"forge_evidence/junit.xml\": \"491be826d161c05b81ecad5a9e7b45603fbe0152d27b8a6fd7279952df1c1b23\", \"forge_evidence/raw.txt\": \"6c62b489fe05f803cfce739612b684a18756e76edd7d3a2e11cae5e7d4bcd228\", \"forge_fixture/settings.json\": \"d23ae010a9c19157b3ba109bb5fe995ebf600a46bf3e167c53784c457b439147\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}",
+      "created": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 6,
+      "stage": 1,
+      "sha": "80b33442f66249583c4fcaf77228059cb02e1888e0770c4fc2897cc475b40fe8",
+      "manifest": "{\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"TEST_PLAN.md\": \"351fb070ddb84b922bea1ab763f0a86013dce4ebf7224da3a87b5d263ee7514a\", \"forge_evidence/ACCEPTANCE_RESULTS.json\": \"904739a0bf1cab547add60062657201b5c3d6866f3b299de203e0fb8bb808acf\", \"forge_evidence/COVERAGE_REPORT.json\": \"f3c5e858132297eb32d50c8a62e82ce49a0271edfc93f9cc862e482a787d1082\", \"forge_evidence/TEST_REPORT.md\": \"6c8305ee6d6152cbb674802b9edd53c122f6ebfd732c13c7837343ec037e3c05\", \"forge_evidence/TEST_RESULTS.json\": \"3b8aba7e9acad3a96c49060b76c2313a1120ccb69637371071156f81b9cd85f2\", \"forge_evidence/junit.xml\": \"491be826d161c05b81ecad5a9e7b45603fbe0152d27b8a6fd7279952df1c1b23\", \"forge_evidence/raw.txt\": \"6c62b489fe05f803cfce739612b684a18756e76edd7d3a2e11cae5e7d4bcd228\", \"forge_fixture/settings.json\": \"94b8ed0d84247e2eadfc2b104da54de77fdf7357a34d5cad6effe4bfdc948991\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}",
+      "created": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 7,
+      "stage": 2,
+      "sha": "4a1a66bc6314470dc928042b7ca8a7725f825004782c5568830763ae1a88131e",
+      "manifest": "{\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"TEST_PLAN.md\": \"351fb070ddb84b922bea1ab763f0a86013dce4ebf7224da3a87b5d263ee7514a\", \"forge_evidence/ACCEPTANCE_RESULTS.json\": \"904739a0bf1cab547add60062657201b5c3d6866f3b299de203e0fb8bb808acf\", \"forge_evidence/COVERAGE_REPORT.json\": \"f3c5e858132297eb32d50c8a62e82ce49a0271edfc93f9cc862e482a787d1082\", \"forge_evidence/TEST_REPORT.md\": \"6c8305ee6d6152cbb674802b9edd53c122f6ebfd732c13c7837343ec037e3c05\", \"forge_evidence/TEST_RESULTS.json\": \"3b8aba7e9acad3a96c49060b76c2313a1120ccb69637371071156f81b9cd85f2\", \"forge_evidence/junit.xml\": \"491be826d161c05b81ecad5a9e7b45603fbe0152d27b8a6fd7279952df1c1b23\", \"forge_evidence/raw.txt\": \"6c62b489fe05f803cfce739612b684a18756e76edd7d3a2e11cae5e7d4bcd228\", \"forge_fixture/settings.json\": \"76adf101d831967b33724d0500bb113e01c76f10937eabb7fbfccb5be11d76e2\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}",
+      "created": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 8,
+      "stage": 3,
+      "sha": "4a1a66bc6314470dc928042b7ca8a7725f825004782c5568830763ae1a88131e",
+      "manifest": "{\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"TEST_PLAN.md\": \"351fb070ddb84b922bea1ab763f0a86013dce4ebf7224da3a87b5d263ee7514a\", \"forge_evidence/ACCEPTANCE_RESULTS.json\": \"904739a0bf1cab547add60062657201b5c3d6866f3b299de203e0fb8bb808acf\", \"forge_evidence/COVERAGE_REPORT.json\": \"f3c5e858132297eb32d50c8a62e82ce49a0271edfc93f9cc862e482a787d1082\", \"forge_evidence/TEST_REPORT.md\": \"6c8305ee6d6152cbb674802b9edd53c122f6ebfd732c13c7837343ec037e3c05\", \"forge_evidence/TEST_RESULTS.json\": \"3b8aba7e9acad3a96c49060b76c2313a1120ccb69637371071156f81b9cd85f2\", \"forge_evidence/junit.xml\": \"491be826d161c05b81ecad5a9e7b45603fbe0152d27b8a6fd7279952df1c1b23\", \"forge_evidence/raw.txt\": \"6c62b489fe05f803cfce739612b684a18756e76edd7d3a2e11cae5e7d4bcd228\", \"forge_fixture/settings.json\": \"76adf101d831967b33724d0500bb113e01c76f10937eabb7fbfccb5be11d76e2\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}",
+      "created": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 9,
+      "stage": 4,
+      "sha": "d0367fefab2a34da689fb026c60855e6d4a46b1da14a3d081909133edd8adb0f",
+      "manifest": "{\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"TEST_PLAN.md\": \"351fb070ddb84b922bea1ab763f0a86013dce4ebf7224da3a87b5d263ee7514a\", \"forge_evidence/ACCEPTANCE_RESULTS.json\": \"3799f9d73fcd6f3def05f45e29a0165efa82ff8b6c1d24f1573d3f10cd79c46b\", \"forge_evidence/COVERAGE_REPORT.json\": \"f3c5e858132297eb32d50c8a62e82ce49a0271edfc93f9cc862e482a787d1082\", \"forge_evidence/TEST_REPORT.md\": \"df3731c60ce4bcfc5e0d96ead57d05fbe7d241a26be4337b8c4cc9ddd1412210\", \"forge_evidence/TEST_RESULTS.json\": \"3b38168aa711c943ad5ac43844e65c78aea322a7c40b5ad6a299068a1ee0a9e6\", \"forge_evidence/junit.xml\": \"827ce9490e133248159aedea0a9d8c0e0efe835fc5b5a7bd3b7ac41be4c19fc0\", \"forge_evidence/raw.txt\": \"e9f67fc659366e0b70ecb59bfbcf499c131536b290091317645f130e6a33b31b\", \"forge_fixture/settings.json\": \"76adf101d831967b33724d0500bb113e01c76f10937eabb7fbfccb5be11d76e2\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}",
+      "created": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 10,
+      "stage": 5,
+      "sha": "8ff146cee838c089c88f53a5ef0c9a2931292e30ce46f531b18d9bc05cc06bbd",
+      "manifest": "{\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"FINAL_REVIEW.md\": \"5386a4313ae557de1d0410b466f783ed983915fca571fc8831f83279152ab13a\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"TEST_PLAN.md\": \"351fb070ddb84b922bea1ab763f0a86013dce4ebf7224da3a87b5d263ee7514a\", \"forge_evidence/ACCEPTANCE_RESULTS.json\": \"3799f9d73fcd6f3def05f45e29a0165efa82ff8b6c1d24f1573d3f10cd79c46b\", \"forge_evidence/COVERAGE_REPORT.json\": \"f3c5e858132297eb32d50c8a62e82ce49a0271edfc93f9cc862e482a787d1082\", \"forge_evidence/TEST_REPORT.md\": \"df3731c60ce4bcfc5e0d96ead57d05fbe7d241a26be4337b8c4cc9ddd1412210\", \"forge_evidence/TEST_RESULTS.json\": \"3b38168aa711c943ad5ac43844e65c78aea322a7c40b5ad6a299068a1ee0a9e6\", \"forge_evidence/junit.xml\": \"827ce9490e133248159aedea0a9d8c0e0efe835fc5b5a7bd3b7ac41be4c19fc0\", \"forge_evidence/raw.txt\": \"e9f67fc659366e0b70ecb59bfbcf499c131536b290091317645f130e6a33b31b\", \"forge_fixture/settings.json\": \"76adf101d831967b33724d0500bb113e01c76f10937eabb7fbfccb5be11d76e2\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}",
+      "created": "2026-12-08 07:52:41"
+    }
+  ],
+  "events": [
+    {
+      "seq": 1,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 0,
+      "kind": "PROJECT_CREATED",
+      "message": "simulation",
+      "time": "2026-12-08T07:52:41.304Z"
+    },
+    {
+      "seq": 2,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 0,
+      "kind": "PROJECT_QUEUED",
+      "message": "start",
+      "time": "2026-12-08T07:52:41.306Z"
+    },
+    {
+      "seq": 3,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 0,
+      "kind": "WORKER_STARTED",
+      "message": "Independent reviewer",
+      "time": "2026-12-08T07:52:41.307Z"
+    },
+    {
+      "seq": 4,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 0,
+      "kind": "ARTIFACT_VERIFIED",
+      "message": "552503afb5c02d75a925f4b0901e572bea862a131c51d4cf3792554228553324",
+      "time": "2026-12-08T07:52:41.312Z"
+    },
+    {
+      "seq": 5,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 0,
+      "kind": "WORKER_COMPLETED",
+      "message": "Generated Independent reviewer fixture",
+      "time": "2026-12-08T07:52:41.312Z"
+    },
+    {
+      "seq": 6,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 1,
+      "kind": "WORKER_STARTED",
+      "message": "Lead developer",
+      "time": "2026-12-08T07:52:41.313Z"
+    },
+    {
+      "seq": 7,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 1,
+      "kind": "ARTIFACT_TRANSFERRED",
+      "message": "552503afb5c02d75a925f4b0901e572bea862a131c51d4cf3792554228553324",
+      "time": "2026-12-08T07:52:41.315Z"
+    },
+    {
+      "seq": 8,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 1,
+      "kind": "ARTIFACT_VERIFIED",
+      "message": "40083cd3e4d49ea453abf311f013c5b1b670676a297f1237253cea5893ad6206",
+      "time": "2026-12-08T07:52:41.318Z"
+    },
+    {
+      "seq": 9,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 1,
+      "kind": "WORKER_COMPLETED",
+      "message": "Generated Lead developer fixture",
+      "time": "2026-12-08T07:52:41.318Z"
+    },
+    {
+      "seq": 10,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 2,
+      "kind": "WORKER_STARTED",
+      "message": "Feature developer",
+      "time": "2026-12-08T07:52:41.319Z"
+    },
+    {
+      "seq": 11,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 2,
+      "kind": "ARTIFACT_TRANSFERRED",
+      "message": "40083cd3e4d49ea453abf311f013c5b1b670676a297f1237253cea5893ad6206",
+      "time": "2026-12-08T07:52:41.322Z"
+    },
+    {
+      "seq": 12,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 2,
+      "kind": "ARTIFACT_VERIFIED",
+      "message": "474c97e0862b2f12b46d73dd482083d85361f1912263371314d7b0b30269245d",
+      "time": "2026-12-08T07:52:41.326Z"
+    },
+    {
+      "seq": 13,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 2,
+      "kind": "WORKER_COMPLETED",
+      "message": "Generated Feature developer fixture",
+      "time": "2026-12-08T07:52:41.326Z"
+    },
+    {
+      "seq": 14,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 3,
+      "kind": "WORKER_STARTED",
+      "message": "Integration developer",
+      "time": "2026-12-08T07:52:41.326Z"
+    },
+    {
+      "seq": 15,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 3,
+      "kind": "ARTIFACT_TRANSFERRED",
+      "message": "474c97e0862b2f12b46d73dd482083d85361f1912263371314d7b0b30269245d",
+      "time": "2026-12-08T07:52:41.329Z"
+    },
+    {
+      "seq": 16,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 3,
+      "kind": "ARTIFACT_VERIFIED",
+      "message": "c9d281e7f86bc9ff1e33f96ce94a104852b541a1dbaa9c11763bc1975bbb3e86",
+      "time": "2026-12-08T07:52:41.334Z"
+    },
+    {
+      "seq": 17,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 3,
+      "kind": "WORKER_COMPLETED",
+      "message": "Generated Integration developer fixture",
+      "time": "2026-12-08T07:52:41.334Z"
+    },
+    {
+      "seq": 18,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 4,
+      "kind": "WORKER_STARTED",
+      "message": "Testing engineer",
+      "time": "2026-12-08T07:52:41.335Z"
+    },
+    {
+      "seq": 19,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 4,
+      "kind": "ARTIFACT_TRANSFERRED",
+      "message": "c9d281e7f86bc9ff1e33f96ce94a104852b541a1dbaa9c11763bc1975bbb3e86",
+      "time": "2026-12-08T07:52:41.338Z"
+    },
+    {
+      "seq": 20,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 4,
+      "kind": "TEST_COMPLETED",
+      "message": "{\"mode\": \"simulation\", \"verifier\": \"JSON document equality\", \"checks\": [{\"file\": \"forge_fixture/settings.json\", \"present\": true, \"passed\": false, \"expected\": {\"interval\": 30, \"enabled\": true}, \"actual\": {\"interval\": 10, \"enabled\": true}}], \"passed\": false, \"acceptance_suite\": {\"executed\": 1, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"log\": \"runTest (__main__.run.<locals>.DocumentCase.runTest)\\nforge_fixture/settings.json ... FAIL\\n\\n======================================================================\\nFAIL: runTest (__main__.run.<locals>.DocumentCase.runTest)\\nforge_fixture/settings.json\\n----------------------------------------------------------------------\\nTraceback (most recent call last):\\n  File \\\"/Users/local/Documents/Codex/2026-12-08/new-chat-5/ClaudeForge/forge/trusted_checks.py\\\", line 20, in runTest\\n    self.assertEqual(self.item[\\\"actual\\\"], self.item[\\\"expected\\\"])\\nAssertionError: {'interval': 10, 'enabled': True} != {'interval': 30, 'enabled': True}\\n- {'enabled': True, 'interval': 10}\\n?                               ^\\n\\n+ {'enabled': True, 'interval': 30}\\n?                               ^\\n\\n\\n----------------------------------------------------------------------\\nRan 1 test in 0.000s\\n\\nFAILED (failures=1)\\n\", \"tracebacks\": [\"Traceback (most recent call last):\\n  File \\\"/Users/local/Documents/Codex/2026-12-08/new-chat-5/ClaudeForge/forge/trusted_checks.py\\\", line 20, in runTest\\n    self.assertEqual(self.item[\\\"actual\\\"], self.item[\\\"expected\\\"])\\nAssertionError: {'interval': 10, 'enabled': True} != {'interval': 30, 'enabled': True}\\n- {'enabled': True, 'interval': 10}\\n?                               ^\\n\\n+ {'enabled': True, 'interval': 30}\\n?                               ^\\n\\n\"], \"passed\": false}, \"generated_code_suite\": \"NOT RUN\"}",
+      "time": "2026-12-08T07:52:41.369Z"
+    },
+    {
+      "seq": 21,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 4,
+      "kind": "DEFECT_CREATED",
+      "message": "Acceptance mismatch sent to lead developer",
+      "time": "2026-12-08T07:52:41.374Z"
+    },
+    {
+      "seq": 22,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 1,
+      "kind": "WORKER_STARTED",
+      "message": "Lead developer",
+      "time": "2026-12-08T07:52:41.375Z"
+    },
+    {
+      "seq": 23,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 1,
+      "kind": "ARTIFACT_TRANSFERRED",
+      "message": "8b7ac66cd5296e79b804c8bbade6be266e25c4f7c95dddcf4737f41489cb5d45",
+      "time": "2026-12-08T07:52:41.380Z"
+    },
+    {
+      "seq": 24,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 1,
+      "kind": "ARTIFACT_VERIFIED",
+      "message": "80b33442f66249583c4fcaf77228059cb02e1888e0770c4fc2897cc475b40fe8",
+      "time": "2026-12-08T07:52:41.386Z"
+    },
+    {
+      "seq": 25,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 1,
+      "kind": "WORKER_COMPLETED",
+      "message": "Generated Lead developer fixture",
+      "time": "2026-12-08T07:52:41.386Z"
+    },
+    {
+      "seq": 26,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 2,
+      "kind": "WORKER_STARTED",
+      "message": "Feature developer",
+      "time": "2026-12-08T07:52:41.387Z"
+    },
+    {
+      "seq": 27,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 2,
+      "kind": "ARTIFACT_TRANSFERRED",
+      "message": "80b33442f66249583c4fcaf77228059cb02e1888e0770c4fc2897cc475b40fe8",
+      "time": "2026-12-08T07:52:41.392Z"
+    },
+    {
+      "seq": 28,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 2,
+      "kind": "ARTIFACT_VERIFIED",
+      "message": "4a1a66bc6314470dc928042b7ca8a7725f825004782c5568830763ae1a88131e",
+      "time": "2026-12-08T07:52:41.400Z"
+    },
+    {
+      "seq": 29,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 2,
+      "kind": "WORKER_COMPLETED",
+      "message": "Generated Feature developer fixture",
+      "time": "2026-12-08T07:52:41.400Z"
+    },
+    {
+      "seq": 30,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 3,
+      "kind": "WORKER_STARTED",
+      "message": "Integration developer",
+      "time": "2026-12-08T07:52:41.401Z"
+    },
+    {
+      "seq": 31,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 3,
+      "kind": "ARTIFACT_TRANSFERRED",
+      "message": "4a1a66bc6314470dc928042b7ca8a7725f825004782c5568830763ae1a88131e",
+      "time": "2026-12-08T07:52:41.406Z"
+    },
+    {
+      "seq": 32,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 3,
+      "kind": "ARTIFACT_VERIFIED",
+      "message": "4a1a66bc6314470dc928042b7ca8a7725f825004782c5568830763ae1a88131e",
+      "time": "2026-12-08T07:52:41.415Z"
+    },
+    {
+      "seq": 33,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 3,
+      "kind": "WORKER_COMPLETED",
+      "message": "Generated Integration developer fixture",
+      "time": "2026-12-08T07:52:41.415Z"
+    },
+    {
+      "seq": 34,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 4,
+      "kind": "WORKER_STARTED",
+      "message": "Testing engineer",
+      "time": "2026-12-08T07:52:41.416Z"
+    },
+    {
+      "seq": 35,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 4,
+      "kind": "ARTIFACT_TRANSFERRED",
+      "message": "4a1a66bc6314470dc928042b7ca8a7725f825004782c5568830763ae1a88131e",
+      "time": "2026-12-08T07:52:41.421Z"
+    },
+    {
+      "seq": 36,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 4,
+      "kind": "TEST_COMPLETED",
+      "message": "{\"mode\": \"simulation\", \"verifier\": \"JSON document equality\", \"checks\": [{\"file\": \"forge_fixture/settings.json\", \"present\": true, \"passed\": true, \"expected\": {\"interval\": 30, \"enabled\": true}, \"actual\": {\"interval\": 30, \"enabled\": true}}], \"passed\": true, \"acceptance_suite\": {\"executed\": 1, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"log\": \"runTest (__main__.run.<locals>.DocumentCase.runTest)\\nforge_fixture/settings.json ... ok\\n\\n----------------------------------------------------------------------\\nRan 1 test in 0.000s\\n\\nOK\\n\", \"tracebacks\": [], \"passed\": true}, \"generated_code_suite\": \"NOT RUN\"}",
+      "time": "2026-12-08T07:52:41.450Z"
+    },
+    {
+      "seq": 37,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 4,
+      "kind": "ARTIFACT_VERIFIED",
+      "message": "d0367fefab2a34da689fb026c60855e6d4a46b1da14a3d081909133edd8adb0f",
+      "time": "2026-12-08T07:52:41.455Z"
+    },
+    {
+      "seq": 38,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 4,
+      "kind": "WORKER_COMPLETED",
+      "message": "Generated Testing engineer fixture",
+      "time": "2026-12-08T07:52:41.455Z"
+    },
+    {
+      "seq": 39,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 5,
+      "kind": "WORKER_STARTED",
+      "message": "Final independent reviewer",
+      "time": "2026-12-08T07:52:41.456Z"
+    },
+    {
+      "seq": 40,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 5,
+      "kind": "ARTIFACT_TRANSFERRED",
+      "message": "d0367fefab2a34da689fb026c60855e6d4a46b1da14a3d081909133edd8adb0f",
+      "time": "2026-12-08T07:52:41.460Z"
+    },
+    {
+      "seq": 41,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 5,
+      "kind": "TEST_COMPLETED",
+      "message": "{\"mode\": \"simulation\", \"verifier\": \"JSON document equality\", \"checks\": [{\"file\": \"forge_fixture/settings.json\", \"present\": true, \"passed\": true, \"expected\": {\"interval\": 30, \"enabled\": true}, \"actual\": {\"interval\": 30, \"enabled\": true}}], \"passed\": true, \"acceptance_suite\": {\"executed\": 1, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"log\": \"runTest (__main__.run.<locals>.DocumentCase.runTest)\\nforge_fixture/settings.json ... ok\\n\\n----------------------------------------------------------------------\\nRan 1 test in 0.000s\\n\\nOK\\n\", \"tracebacks\": [], \"passed\": true}, \"generated_code_suite\": \"NOT RUN\"}",
+      "time": "2026-12-08T07:52:41.490Z"
+    },
+    {
+      "seq": 42,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 5,
+      "kind": "ARTIFACT_VERIFIED",
+      "message": "8ff146cee838c089c88f53a5ef0c9a2931292e30ce46f531b18d9bc05cc06bbd",
+      "time": "2026-12-08T07:52:41.496Z"
+    },
+    {
+      "seq": 43,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 5,
+      "kind": "WORKER_COMPLETED",
+      "message": "Generated Final independent reviewer fixture",
+      "time": "2026-12-08T07:52:41.496Z"
+    },
+    {
+      "seq": 44,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 6,
+      "kind": "REVIEW_COMPLETED",
+      "message": "Final snapshot recorded",
+      "time": "2026-12-08T07:52:41.496Z"
+    },
+    {
+      "seq": 45,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "stage": 6,
+      "kind": "APPROVED",
+      "message": "Owner approved delivery",
+      "time": "2026-12-08T07:52:41.608Z"
+    }
+  ],
+  "tests": [
+    {
+      "id": 1,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "report": "{\"mode\": \"simulation\", \"verifier\": \"JSON document equality\", \"checks\": [{\"file\": \"forge_fixture/settings.json\", \"present\": true, \"passed\": false, \"expected\": {\"interval\": 30, \"enabled\": true}, \"actual\": {\"interval\": 10, \"enabled\": true}}], \"passed\": false, \"acceptance_suite\": {\"executed\": 1, \"failures\": 1, \"errors\": 0, \"skipped\": 0, \"log\": \"runTest (__main__.run.<locals>.DocumentCase.runTest)\\nforge_fixture/settings.json ... FAIL\\n\\n======================================================================\\nFAIL: runTest (__main__.run.<locals>.DocumentCase.runTest)\\nforge_fixture/settings.json\\n----------------------------------------------------------------------\\nTraceback (most recent call last):\\n  File \\\"/Users/local/Documents/Codex/2026-12-08/new-chat-5/ClaudeForge/forge/trusted_checks.py\\\", line 20, in runTest\\n    self.assertEqual(self.item[\\\"actual\\\"], self.item[\\\"expected\\\"])\\nAssertionError: {'interval': 10, 'enabled': True} != {'interval': 30, 'enabled': True}\\n- {'enabled': True, 'interval': 10}\\n?                               ^\\n\\n+ {'enabled': True, 'interval': 30}\\n?                               ^\\n\\n\\n----------------------------------------------------------------------\\nRan 1 test in 0.000s\\n\\nFAILED (failures=1)\\n\", \"tracebacks\": [\"Traceback (most recent call last):\\n  File \\\"/Users/local/Documents/Codex/2026-12-08/new-chat-5/ClaudeForge/forge/trusted_checks.py\\\", line 20, in runTest\\n    self.assertEqual(self.item[\\\"actual\\\"], self.item[\\\"expected\\\"])\\nAssertionError: {'interval': 10, 'enabled': True} != {'interval': 30, 'enabled': True}\\n- {'enabled': True, 'interval': 10}\\n?                               ^\\n\\n+ {'enabled': True, 'interval': 30}\\n?                               ^\\n\\n\"], \"passed\": false}, \"generated_code_suite\": \"NOT RUN\"}"
+    },
+    {
+      "id": 2,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "report": "{\"mode\": \"simulation\", \"verifier\": \"JSON document equality\", \"checks\": [{\"file\": \"forge_fixture/settings.json\", \"present\": true, \"passed\": true, \"expected\": {\"interval\": 30, \"enabled\": true}, \"actual\": {\"interval\": 30, \"enabled\": true}}], \"passed\": true, \"acceptance_suite\": {\"executed\": 1, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"log\": \"runTest (__main__.run.<locals>.DocumentCase.runTest)\\nforge_fixture/settings.json ... ok\\n\\n----------------------------------------------------------------------\\nRan 1 test in 0.000s\\n\\nOK\\n\", \"tracebacks\": [], \"passed\": true}, \"generated_code_suite\": \"NOT RUN\"}"
+    },
+    {
+      "id": 3,
+      "project": "020784aa-dbdf-4760-b16d-75996dea1c45",
+      "report": "{\"mode\": \"simulation\", \"verifier\": \"JSON document equality\", \"checks\": [{\"file\": \"forge_fixture/settings.json\", \"present\": true, \"passed\": true, \"expected\": {\"interval\": 30, \"enabled\": true}, \"actual\": {\"interval\": 30, \"enabled\": true}}], \"passed\": true, \"acceptance_suite\": {\"executed\": 1, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"log\": \"runTest (__main__.run.<locals>.DocumentCase.runTest)\\nforge_fixture/settings.json ... ok\\n\\n----------------------------------------------------------------------\\nRan 1 test in 0.000s\\n\\nOK\\n\", \"tracebacks\": [], \"passed\": true}, \"generated_code_suite\": \"NOT RUN\"}"
+    }
+  ],
+  "attempts": [
+    {
+      "id": 1,
+      "stage": 0,
+      "result": "{\"run_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"project_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"worker_id\": 1, \"stage_id\": \"REVIEWING\", \"attempt_id\": 1, \"execution_mode\": \"simulation\", \"execution_status\": \"completed\", \"completed_tasks\": [\"Generated Independent reviewer fixture\"], \"incomplete_tasks\": [], \"identified_issues\": [], \"files_created\": [\"ACCEPTANCE_CRITERIA.json\", \"IMPLEMENTATION_PLAN.md\", \"REQUIREMENTS.md\", \"REVIEW.md\", \"TASK_ASSIGNMENTS.json\"], \"files_modified\": [], \"files_deleted\": [], \"recommended_next_action\": \"DEVELOPING_CORE\", \"acceptance_criteria_status\": null, \"artifact_manifest\": {\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}, \"input_artifact\": \"e1ce34e06935e3f0bab9ffaf99902d59402830a9bf39ee1f34e220bf885386c3\", \"error_details\": null, \"summary\": \"Generated Independent reviewer fixture\", \"duration\": 0.0045561249999082065, \"usage\": null, \"files\": [\"REQUIREMENTS.md\", \"REVIEW.md\", \"IMPLEMENTATION_PLAN.md\", \"ACCEPTANCE_CRITERIA.json\", \"TASK_ASSIGNMENTS.json\"], \"sha256\": \"552503afb5c02d75a925f4b0901e572bea862a131c51d4cf3792554228553324\"}",
+      "started": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 2,
+      "stage": 1,
+      "result": "{\"run_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"project_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"worker_id\": 2, \"stage_id\": \"DEVELOPING_CORE\", \"attempt_id\": 2, \"execution_mode\": \"simulation\", \"execution_status\": \"completed\", \"completed_tasks\": [\"Generated Lead developer fixture\"], \"incomplete_tasks\": [], \"identified_issues\": [], \"files_created\": [\"DEVELOPMENT_REPORT.md\", \"IMPLEMENTATION_STATUS.json\", \"forge_fixture/settings.json\"], \"files_modified\": [], \"files_deleted\": [], \"recommended_next_action\": \"DEVELOPING_FEATURES\", \"acceptance_criteria_status\": null, \"artifact_manifest\": {\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"forge_fixture/settings.json\": \"8f62e4719d63ffed7263edabb2190da05634d6d23c0ff5594d517bf6940fa7f8\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}, \"input_artifact\": \"552503afb5c02d75a925f4b0901e572bea862a131c51d4cf3792554228553324\", \"error_details\": null, \"summary\": \"Generated Lead developer fixture\", \"duration\": 0.005147541000042111, \"usage\": null, \"files\": [\"DEVELOPMENT_REPORT.md\", \"IMPLEMENTATION_STATUS.json\", \"forge_fixture/settings.json\"], \"sha256\": \"40083cd3e4d49ea453abf311f013c5b1b670676a297f1237253cea5893ad6206\"}",
+      "started": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 3,
+      "stage": 2,
+      "result": "{\"run_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"project_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"worker_id\": 3, \"stage_id\": \"DEVELOPING_FEATURES\", \"attempt_id\": 3, \"execution_mode\": \"simulation\", \"execution_status\": \"completed\", \"completed_tasks\": [\"Generated Feature developer fixture\"], \"incomplete_tasks\": [], \"identified_issues\": [], \"files_created\": [\"FEATURES_REPORT.md\", \"FEATURE_STATUS.json\"], \"files_modified\": [\"forge_fixture/settings.json\"], \"files_deleted\": [], \"recommended_next_action\": \"INTEGRATING\", \"acceptance_criteria_status\": null, \"artifact_manifest\": {\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"forge_fixture/settings.json\": \"d23ae010a9c19157b3ba109bb5fe995ebf600a46bf3e167c53784c457b439147\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}, \"input_artifact\": \"40083cd3e4d49ea453abf311f013c5b1b670676a297f1237253cea5893ad6206\", \"error_details\": null, \"summary\": \"Generated Feature developer fixture\", \"duration\": 0.0062465000000884174, \"usage\": null, \"files\": [\"FEATURES_REPORT.md\", \"FEATURE_STATUS.json\", \"forge_fixture/settings.json\"], \"sha256\": \"474c97e0862b2f12b46d73dd482083d85361f1912263371314d7b0b30269245d\"}",
+      "started": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 4,
+      "stage": 3,
+      "result": "{\"run_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"project_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"worker_id\": 4, \"stage_id\": \"INTEGRATING\", \"attempt_id\": 4, \"execution_mode\": \"simulation\", \"execution_status\": \"completed\", \"completed_tasks\": [\"Generated Integration developer fixture\"], \"incomplete_tasks\": [], \"identified_issues\": [], \"files_created\": [\"CONFIGURATION_GUIDE.md\", \"DEPLOYMENT_GUIDE.md\", \"INTEGRATION_REPORT.md\", \"OPTIMIZATION_REPORT.md\"], \"files_modified\": [], \"files_deleted\": [], \"recommended_next_action\": \"TESTING\", \"acceptance_criteria_status\": null, \"artifact_manifest\": {\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"forge_fixture/settings.json\": \"d23ae010a9c19157b3ba109bb5fe995ebf600a46bf3e167c53784c457b439147\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}, \"input_artifact\": \"474c97e0862b2f12b46d73dd482083d85361f1912263371314d7b0b30269245d\", \"error_details\": null, \"summary\": \"Generated Integration developer fixture\", \"duration\": 0.007502000000386033, \"usage\": null, \"files\": [\"INTEGRATION_REPORT.md\", \"CONFIGURATION_GUIDE.md\", \"DEPLOYMENT_GUIDE.md\", \"OPTIMIZATION_REPORT.md\"], \"sha256\": \"c9d281e7f86bc9ff1e33f96ce94a104852b541a1dbaa9c11763bc1975bbb3e86\"}",
+      "started": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 5,
+      "stage": 4,
+      "result": null,
+      "started": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 6,
+      "stage": 1,
+      "result": "{\"run_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"project_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"worker_id\": 2, \"stage_id\": \"DEVELOPING_CORE\", \"attempt_id\": 6, \"execution_mode\": \"simulation\", \"execution_status\": \"completed\", \"completed_tasks\": [\"Generated Lead developer fixture\"], \"incomplete_tasks\": [], \"identified_issues\": [], \"files_created\": [], \"files_modified\": [\"DEVELOPMENT_REPORT.md\", \"IMPLEMENTATION_STATUS.json\", \"forge_fixture/settings.json\"], \"files_deleted\": [], \"recommended_next_action\": \"DEVELOPING_FEATURES\", \"acceptance_criteria_status\": null, \"artifact_manifest\": {\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"TEST_PLAN.md\": \"351fb070ddb84b922bea1ab763f0a86013dce4ebf7224da3a87b5d263ee7514a\", \"forge_evidence/ACCEPTANCE_RESULTS.json\": \"904739a0bf1cab547add60062657201b5c3d6866f3b299de203e0fb8bb808acf\", \"forge_evidence/COVERAGE_REPORT.json\": \"f3c5e858132297eb32d50c8a62e82ce49a0271edfc93f9cc862e482a787d1082\", \"forge_evidence/TEST_REPORT.md\": \"6c8305ee6d6152cbb674802b9edd53c122f6ebfd732c13c7837343ec037e3c05\", \"forge_evidence/TEST_RESULTS.json\": \"3b8aba7e9acad3a96c49060b76c2313a1120ccb69637371071156f81b9cd85f2\", \"forge_evidence/junit.xml\": \"491be826d161c05b81ecad5a9e7b45603fbe0152d27b8a6fd7279952df1c1b23\", \"forge_evidence/raw.txt\": \"6c62b489fe05f803cfce739612b684a18756e76edd7d3a2e11cae5e7d4bcd228\", \"forge_fixture/settings.json\": \"94b8ed0d84247e2eadfc2b104da54de77fdf7357a34d5cad6effe4bfdc948991\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}, \"input_artifact\": \"8b7ac66cd5296e79b804c8bbade6be266e25c4f7c95dddcf4737f41489cb5d45\", \"error_details\": null, \"summary\": \"Generated Lead developer fixture\", \"duration\": 0.010738625000158208, \"usage\": null, \"files\": [\"DEVELOPMENT_REPORT.md\", \"IMPLEMENTATION_STATUS.json\", \"forge_fixture/settings.json\"], \"sha256\": \"80b33442f66249583c4fcaf77228059cb02e1888e0770c4fc2897cc475b40fe8\"}",
+      "started": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 7,
+      "stage": 2,
+      "result": "{\"run_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"project_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"worker_id\": 3, \"stage_id\": \"DEVELOPING_FEATURES\", \"attempt_id\": 7, \"execution_mode\": \"simulation\", \"execution_status\": \"completed\", \"completed_tasks\": [\"Generated Feature developer fixture\"], \"incomplete_tasks\": [], \"identified_issues\": [], \"files_created\": [], \"files_modified\": [\"FEATURES_REPORT.md\", \"FEATURE_STATUS.json\", \"forge_fixture/settings.json\"], \"files_deleted\": [], \"recommended_next_action\": \"INTEGRATING\", \"acceptance_criteria_status\": null, \"artifact_manifest\": {\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"TEST_PLAN.md\": \"351fb070ddb84b922bea1ab763f0a86013dce4ebf7224da3a87b5d263ee7514a\", \"forge_evidence/ACCEPTANCE_RESULTS.json\": \"904739a0bf1cab547add60062657201b5c3d6866f3b299de203e0fb8bb808acf\", \"forge_evidence/COVERAGE_REPORT.json\": \"f3c5e858132297eb32d50c8a62e82ce49a0271edfc93f9cc862e482a787d1082\", \"forge_evidence/TEST_REPORT.md\": \"6c8305ee6d6152cbb674802b9edd53c122f6ebfd732c13c7837343ec037e3c05\", \"forge_evidence/TEST_RESULTS.json\": \"3b8aba7e9acad3a96c49060b76c2313a1120ccb69637371071156f81b9cd85f2\", \"forge_evidence/junit.xml\": \"491be826d161c05b81ecad5a9e7b45603fbe0152d27b8a6fd7279952df1c1b23\", \"forge_evidence/raw.txt\": \"6c62b489fe05f803cfce739612b684a18756e76edd7d3a2e11cae5e7d4bcd228\", \"forge_fixture/settings.json\": \"76adf101d831967b33724d0500bb113e01c76f10937eabb7fbfccb5be11d76e2\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}, \"input_artifact\": \"80b33442f66249583c4fcaf77228059cb02e1888e0770c4fc2897cc475b40fe8\", \"error_details\": null, \"summary\": \"Generated Feature developer fixture\", \"duration\": 0.012886625000646745, \"usage\": null, \"files\": [\"FEATURES_REPORT.md\", \"FEATURE_STATUS.json\", \"forge_fixture/settings.json\"], \"sha256\": \"4a1a66bc6314470dc928042b7ca8a7725f825004782c5568830763ae1a88131e\"}",
+      "started": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 8,
+      "stage": 3,
+      "result": "{\"run_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"project_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"worker_id\": 4, \"stage_id\": \"INTEGRATING\", \"attempt_id\": 8, \"execution_mode\": \"simulation\", \"execution_status\": \"completed\", \"completed_tasks\": [\"Generated Integration developer fixture\"], \"incomplete_tasks\": [], \"identified_issues\": [], \"files_created\": [], \"files_modified\": [\"CONFIGURATION_GUIDE.md\", \"DEPLOYMENT_GUIDE.md\", \"INTEGRATION_REPORT.md\", \"OPTIMIZATION_REPORT.md\"], \"files_deleted\": [], \"recommended_next_action\": \"TESTING\", \"acceptance_criteria_status\": null, \"artifact_manifest\": {\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"TEST_PLAN.md\": \"351fb070ddb84b922bea1ab763f0a86013dce4ebf7224da3a87b5d263ee7514a\", \"forge_evidence/ACCEPTANCE_RESULTS.json\": \"904739a0bf1cab547add60062657201b5c3d6866f3b299de203e0fb8bb808acf\", \"forge_evidence/COVERAGE_REPORT.json\": \"f3c5e858132297eb32d50c8a62e82ce49a0271edfc93f9cc862e482a787d1082\", \"forge_evidence/TEST_REPORT.md\": \"6c8305ee6d6152cbb674802b9edd53c122f6ebfd732c13c7837343ec037e3c05\", \"forge_evidence/TEST_RESULTS.json\": \"3b8aba7e9acad3a96c49060b76c2313a1120ccb69637371071156f81b9cd85f2\", \"forge_evidence/junit.xml\": \"491be826d161c05b81ecad5a9e7b45603fbe0152d27b8a6fd7279952df1c1b23\", \"forge_evidence/raw.txt\": \"6c62b489fe05f803cfce739612b684a18756e76edd7d3a2e11cae5e7d4bcd228\", \"forge_fixture/settings.json\": \"76adf101d831967b33724d0500bb113e01c76f10937eabb7fbfccb5be11d76e2\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}, \"input_artifact\": \"4a1a66bc6314470dc928042b7ca8a7725f825004782c5568830763ae1a88131e\", \"error_details\": null, \"summary\": \"Generated Integration developer fixture\", \"duration\": 0.013472333000208891, \"usage\": null, \"files\": [\"INTEGRATION_REPORT.md\", \"CONFIGURATION_GUIDE.md\", \"DEPLOYMENT_GUIDE.md\", \"OPTIMIZATION_REPORT.md\"], \"sha256\": \"4a1a66bc6314470dc928042b7ca8a7725f825004782c5568830763ae1a88131e\"}",
+      "started": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 9,
+      "stage": 4,
+      "result": "{\"run_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"project_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"worker_id\": 5, \"stage_id\": \"TESTING\", \"attempt_id\": 9, \"execution_mode\": \"simulation\", \"execution_status\": \"completed\", \"completed_tasks\": [\"Generated Testing engineer fixture\"], \"incomplete_tasks\": [], \"identified_issues\": [], \"files_created\": [], \"files_modified\": [\"TEST_PLAN.md\"], \"files_deleted\": [], \"recommended_next_action\": \"FINAL_REVIEW\", \"acceptance_criteria_status\": [{\"file\": \"forge_fixture/settings.json\", \"present\": true, \"passed\": true, \"expected\": {\"interval\": 30, \"enabled\": true}, \"actual\": {\"interval\": 30, \"enabled\": true}}], \"artifact_manifest\": {\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"TEST_PLAN.md\": \"351fb070ddb84b922bea1ab763f0a86013dce4ebf7224da3a87b5d263ee7514a\", \"forge_evidence/ACCEPTANCE_RESULTS.json\": \"3799f9d73fcd6f3def05f45e29a0165efa82ff8b6c1d24f1573d3f10cd79c46b\", \"forge_evidence/COVERAGE_REPORT.json\": \"f3c5e858132297eb32d50c8a62e82ce49a0271edfc93f9cc862e482a787d1082\", \"forge_evidence/TEST_REPORT.md\": \"df3731c60ce4bcfc5e0d96ead57d05fbe7d241a26be4337b8c4cc9ddd1412210\", \"forge_evidence/TEST_RESULTS.json\": \"3b38168aa711c943ad5ac43844e65c78aea322a7c40b5ad6a299068a1ee0a9e6\", \"forge_evidence/junit.xml\": \"827ce9490e133248159aedea0a9d8c0e0efe835fc5b5a7bd3b7ac41be4c19fc0\", \"forge_evidence/raw.txt\": \"e9f67fc659366e0b70ecb59bfbcf499c131536b290091317645f130e6a33b31b\", \"forge_fixture/settings.json\": \"76adf101d831967b33724d0500bb113e01c76f10937eabb7fbfccb5be11d76e2\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}, \"input_artifact\": \"4a1a66bc6314470dc928042b7ca8a7725f825004782c5568830763ae1a88131e\", \"error_details\": null, \"summary\": \"Generated Testing engineer fixture\", \"duration\": 0.03898304199992708, \"usage\": null, \"files\": [\"TEST_PLAN.md\"], \"sha256\": \"d0367fefab2a34da689fb026c60855e6d4a46b1da14a3d081909133edd8adb0f\"}",
+      "started": "2026-12-08 07:52:41"
+    },
+    {
+      "id": 10,
+      "stage": 5,
+      "result": "{\"run_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"project_id\": \"020784aa-dbdf-4760-b16d-75996dea1c45\", \"worker_id\": 1, \"stage_id\": \"FINAL_REVIEW\", \"attempt_id\": 10, \"execution_mode\": \"simulation\", \"execution_status\": \"completed\", \"completed_tasks\": [\"Generated Final independent reviewer fixture\"], \"incomplete_tasks\": [], \"identified_issues\": [], \"files_created\": [\"FINAL_REVIEW.md\"], \"files_modified\": [], \"files_deleted\": [], \"recommended_next_action\": \"approval\", \"acceptance_criteria_status\": [{\"file\": \"forge_fixture/settings.json\", \"present\": true, \"passed\": true, \"expected\": {\"interval\": 30, \"enabled\": true}, \"actual\": {\"interval\": 30, \"enabled\": true}}], \"artifact_manifest\": {\"ACCEPTANCE_CRITERIA.json\": \"1b360bb6a6dab9ea58131ba4dde5897d242012dc2921c9800ce6f165a63a65fa\", \"CONFIGURATION_GUIDE.md\": \"55b13c04fe8ee50e0ccc5ad0d82df5cfc01ebfad1c7225126c227b3303fef84e\", \"DEPLOYMENT_GUIDE.md\": \"e06cc6f95ad327d83192e501f22d7ab35bf5702b38536f50cf9cda5b4c1303f8\", \"DEVELOPMENT_REPORT.md\": \"ecd4ab224ae2e6b27b68e6655dc316873853d1403c358ca1c7b95d56f01bbab4\", \"FEATURES_REPORT.md\": \"2804925beb0527e64c7bda6613b353ec822c404ee31d0782dfb85a9a85b9bed3\", \"FEATURE_STATUS.json\": \"2e36f1b3aac0025cfd5d61cf5733708588ed3c3b8b2b4ac1148eb4f9ef360a5b\", \"FINAL_REVIEW.md\": \"5386a4313ae557de1d0410b466f783ed983915fca571fc8831f83279152ab13a\", \"IMPLEMENTATION_PLAN.md\": \"fd8d49727d42f9e72d51b3f699afc2ba2b32ab07fb8eee12f17feda6e9b6ce2f\", \"IMPLEMENTATION_STATUS.json\": \"5a1cd9ac1c580a96bc47a82cf75bfbaea4a941dee5d0f262bf17ca6ef19827fb\", \"INTEGRATION_REPORT.md\": \"1ef8171a49306b6b103b20b1fdf9c38b5309957dd476002a6cc7b2e8047aaf9a\", \"OPTIMIZATION_REPORT.md\": \"bf29e3c567c841c4ba54720b4bd0940d65fde2efb6a393b82111adb8bccb5e5e\", \"REQUIREMENTS.md\": \"87f2a0b13bcb71747c25af809e71345d9222e787ba1fcba72c95c7b6408b4eb1\", \"REVIEW.md\": \"baaac46e84ea9f5079eb70fcdc8beb4ed3fedcb8391a1cf2cc55f78acec22f7e\", \"TASK_ASSIGNMENTS.json\": \"1de7fbd09e29497295649107e41edc50fd621082fd7d3e177fcfac0f652f70ad\", \"TEST_PLAN.md\": \"351fb070ddb84b922bea1ab763f0a86013dce4ebf7224da3a87b5d263ee7514a\", \"forge_evidence/ACCEPTANCE_RESULTS.json\": \"3799f9d73fcd6f3def05f45e29a0165efa82ff8b6c1d24f1573d3f10cd79c46b\", \"forge_evidence/COVERAGE_REPORT.json\": \"f3c5e858132297eb32d50c8a62e82ce49a0271edfc93f9cc862e482a787d1082\", \"forge_evidence/TEST_REPORT.md\": \"df3731c60ce4bcfc5e0d96ead57d05fbe7d241a26be4337b8c4cc9ddd1412210\", \"forge_evidence/TEST_RESULTS.json\": \"3b38168aa711c943ad5ac43844e65c78aea322a7c40b5ad6a299068a1ee0a9e6\", \"forge_evidence/junit.xml\": \"827ce9490e133248159aedea0a9d8c0e0efe835fc5b5a7bd3b7ac41be4c19fc0\", \"forge_evidence/raw.txt\": \"e9f67fc659366e0b70ecb59bfbcf499c131536b290091317645f130e6a33b31b\", \"forge_fixture/settings.json\": \"76adf101d831967b33724d0500bb113e01c76f10937eabb7fbfccb5be11d76e2\", \"original.md\": \"1cc358ec103770ee914d5761c4b0ceeb20a2aea9123c5e87d96cdc2b7fb23c6d\"}, \"input_artifact\": \"d0367fefab2a34da689fb026c60855e6d4a46b1da14a3d081909133edd8adb0f\", \"error_details\": null, \"summary\": \"Generated Final independent reviewer fixture\", \"duration\": 0.0397326249994876, \"usage\": null, \"files\": [\"FINAL_REVIEW.md\"], \"sha256\": \"8ff146cee838c089c88f53a5ef0c9a2931292e30ce46f531b18d9bc05cc06bbd\"}",
+      "started": "2026-12-08 07:52:41"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: /Users/local/Documents/Codex/2026-12-08/new-chat-5/ClaudeForge
+configfile: pyproject.toml
+plugins: cov-7.1.0, platformdirs-4.14.9, hypothesis-6.170.33, anyio-4.16.0
+collected 36 items
+
+tests/test_platform.py ................................F...              [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_mocked_provider_json_and_usage ______________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x10a5bcbc0>
+
+    def test_mocked_provider_json_and_usage(monkeypatch):
+        import asyncio
+    
+        import httpx
+        from anthropic import AsyncAnthropic
+    
+        monkeypatch.setenv("FORGE_CLAUDE_2_KEY", "fixture-credential")
+    
+        def respond(request):
+            assert request.url.path.endswith("/messages")
+            assert (
+                request.headers.get("x-api-key") == "fixture-credential"
+                or request.headers.get("authorization") == "Bearer fixture-credential"
+            )
+            return httpx.Response(
+                200,
+                json={
+                    "id": "fixture",
+                    "type": "message",
+                    "role": "assistant",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": json.dumps(
+                                {"summary": "OK", "decision": "ready", "files": {}}
+                            ),
+                        }
+                    ],
+                    "model": "fixture",
+                    "stop_reason": "end_turn",
+                    "usage": {"input_tokens": 4, "output_tokens": 2},
+                },
+            )
+    
+        def client(**kw):
+            return AsyncAnthropic(
+                **kw, http_client=httpx.AsyncClient(transport=httpx.MockTransport(respond))
+            )
+    
+        monkeypatch.setattr(providers, "AsyncAnthropic", client)
+>       output, usage = asyncio.run(
+            providers.live(
+                {"id": 2, "enabled": True, "model": "fixture", "timeout": 5, "tokens": 256},
+                "review",
+                "project",
+            )
+        )
+
+tests/test_platform.py:412: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/base_events.py:691: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+forge/providers.py:105: in live
+    async with AsyncAnthropic(
+tests/test_platform.py:407: in client
+    return AsyncAnthropic(
+.venv/lib/python3.12/site-packages/anthropic/_client.py:679: in __init__
+    super().__init__(
+.venv/lib/python3.12/site-packages/anthropic/_base_client.py:2000: in __init__
+    _reject_httpx_object("http_client", http_client)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'http_client', value = <httpx.AsyncClient object at 0x10a880650>
+
+    def _reject_httpx_object(name: str, value: object) -> None:
+        """`httpx` objects don't work with `httpx2`, and would otherwise fail deep inside a request."""
+        for cls in type(value).__mro__:
+            module = getattr(cls, "__module__", None)
+            if isinstance(module, str) and module.partition(".")[0] == "httpx":
+>               raise TypeError(
+                    f"Invalid `{name}` argument; `httpx.{cls.__name__}` is from the `httpx` package, but this SDK uses `httpx2`. Use `httpx2.{cls.__name__}` instead."
+                )
+E               TypeError: Invalid `http_client` argument; `httpx.AsyncClient` is from the `httpx` package, but this SDK uses `httpx2`. Use `httpx2.AsyncClient` instead.
+
+.venv/lib/python3.12/site-packages/anthropic/_base_client.py:171: TypeError
+- generated xml file: /Users/local/Documents/Codex/2026-12-08/new-chat-5/ClaudeForge/reports/unit.xml -
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.12.16-final-0 _______________
+
+Name                      Stmts   Miss  Cover   Missing
+-------------------------------------------------------
+forge/__init__.py             0      0   100%
+forge/archive.py             80      2    98%   105, 136
+forge/engine.py             136      5    96%   23, 52-53, 55, 101
+forge/providers.py           73     12    84%   43-46, 111-118, 124, 126, 134, 137, 152
+forge/sandbox.py             38     26    32%   27-87
+forge/store.py               41      1    98%   44
+forge/trusted_checks.py      19      1    95%   38
+forge/web.py                225     35    84%   47, 77, 102, 108, 122, 124, 130, 214, 244-261, 277, 306-312, 324, 330-337
+-------------------------------------------------------
+TOTAL                       612     82    87%
+Coverage JSON written to file reports/coverage.json
+=========================== short test summary info ============================
+FAILED tests/test_platform.py::test_mocked_provider_json_and_usage - TypeErro...
+========================= 1 failed, 35 passed in 5.44s =========================

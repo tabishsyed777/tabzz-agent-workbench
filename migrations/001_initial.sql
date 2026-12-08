@@ -1,0 +1,10 @@
+create table if not exists projects(id text primary key,name text,prompt text,mode text,state text,step integer default 0,control text default '',repairs integer default 0,cap integer,fixture text,error text default '',seed text,seed_hash text);
+create table if not exists events(seq integer primary key,project text references projects,stage integer,kind text,message text,time text default(strftime('%Y-%m-%dT%H:%M:%fZ','now')));
+create index if not exists event_project on events(project,seq);
+create table if not exists artifacts(id integer primary key,project text references projects,stage integer,path text unique,sha text,manifest text,created text default current_timestamp);
+create table if not exists attempts(id integer primary key,project text references projects,stage integer,prompt text,result text,started text default current_timestamp);
+create table if not exists workers(id integer primary key,model text default '',enabled integer default 1,tokens integer default 4096,timeout integer default 90);
+create table if not exists templates(stage integer primary key,body text);
+create table if not exists tests(id integer primary key,project text references projects,report text);
+create table if not exists approvals(project text primary key references projects,at text default current_timestamp);
+PRAGMA user_version=1;

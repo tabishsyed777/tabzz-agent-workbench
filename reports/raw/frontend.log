@@ -1,0 +1,19 @@
+
+> claudeforge-console@0.1.0 test
+> vitest run
+
+
+ RUN  v3.2.7 /Users/local/Documents/Codex/2026-12-08/new-chat-5/ClaudeForge/frontend
+
+ ✓ src/main.test.tsx (2 tests) 78ms
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  13:11:00
+   Duration  1.15s (transform 126ms, setup 0ms, collect 224ms, tests 78ms, environment 422ms, prepare 93ms)
+
+npm notice
+npm notice New major version of npm available! 11.20.0 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

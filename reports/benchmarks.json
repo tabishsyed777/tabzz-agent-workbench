@@ -1,0 +1,36 @@
+{
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.16",
+  "seed_bytes": 143,
+  "runs": [
+    {
+      "scenario": "repair",
+      "create_ms": 4.477166000469879,
+      "until_review_event_ms": 296.06041700026253
+    },
+    {
+      "scenario": "standard",
+      "create_ms": 2.3227500005305046,
+      "until_review_event_ms": 300.17120799948316
+    },
+    {
+      "scenario": "standard",
+      "create_ms": 4.852125000070373,
+      "until_review_event_ms": 310.2163749999818
+    },
+    {
+      "scenario": "standard",
+      "create_ms": 5.507665999175515,
+      "until_review_event_ms": 324.7366250006962
+    },
+    {
+      "scenario": "standard",
+      "create_ms": 4.526167000221903,
+      "until_review_event_ms": 310.5150000001231
+    }
+  ],
+  "standard_median_ms": 310.36568750005245,
+  "standard_p95_inclusive_ms": 322.60338125061025,
+  "children_maxrss_platform_units": 102088704
+}

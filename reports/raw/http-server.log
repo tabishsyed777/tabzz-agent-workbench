@@ -1,0 +1,67 @@
+INFO:     Started server process [8604]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:51379 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51391 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51392 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51392 - "POST /api/projects HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51392 - "POST /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51392 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/10 HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:51393 - "POST /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/approve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/3 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/020784aa-dbdf-4760-b16d-75996dea1c45/artifacts/10 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "POST /api/projects HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51393 - "POST /api/projects/119eef89-27b9-4e14-be4d-c7f41ef9b222/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51393 - "GET /api/projects/119eef89-27b9-4e14-be4d-c7f41ef9b222/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51394 - "GET /api/projects/119eef89-27b9-4e14-be4d-c7f41ef9b222 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51394 - "GET /api/projects/119eef89-27b9-4e14-be4d-c7f41ef9b222/artifacts/16 HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:51394 - "POST /api/projects/119eef89-27b9-4e14-be4d-c7f41ef9b222/approve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51394 - "GET /api/projects/119eef89-27b9-4e14-be4d-c7f41ef9b222/artifacts/16 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51394 - "POST /api/projects HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51394 - "POST /api/projects/f5bfbfba-8252-47cd-9184-71eb2112a0c8/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51394 - "GET /api/projects/f5bfbfba-8252-47cd-9184-71eb2112a0c8/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51395 - "GET /api/projects/f5bfbfba-8252-47cd-9184-71eb2112a0c8 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51395 - "GET /api/projects/f5bfbfba-8252-47cd-9184-71eb2112a0c8/artifacts/22 HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:51395 - "POST /api/projects/f5bfbfba-8252-47cd-9184-71eb2112a0c8/approve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51395 - "GET /api/projects/f5bfbfba-8252-47cd-9184-71eb2112a0c8/artifacts/22 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51395 - "POST /api/projects HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51395 - "POST /api/projects/f435daf2-cd98-4106-a301-4af1dc67fc3c/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51395 - "GET /api/projects/f435daf2-cd98-4106-a301-4af1dc67fc3c/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51396 - "GET /api/projects/f435daf2-cd98-4106-a301-4af1dc67fc3c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51396 - "GET /api/projects/f435daf2-cd98-4106-a301-4af1dc67fc3c/artifacts/28 HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:51396 - "POST /api/projects/f435daf2-cd98-4106-a301-4af1dc67fc3c/approve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51396 - "GET /api/projects/f435daf2-cd98-4106-a301-4af1dc67fc3c/artifacts/28 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51396 - "POST /api/projects HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51396 - "POST /api/projects/802387b7-7d69-4e96-acb2-b1c8fcc7ade4/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51396 - "GET /api/projects/802387b7-7d69-4e96-acb2-b1c8fcc7ade4/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51397 - "GET /api/projects/802387b7-7d69-4e96-acb2-b1c8fcc7ade4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51397 - "GET /api/projects/802387b7-7d69-4e96-acb2-b1c8fcc7ade4/artifacts/34 HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:51397 - "POST /api/projects/802387b7-7d69-4e96-acb2-b1c8fcc7ade4/approve HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51397 - "GET /api/projects/802387b7-7d69-4e96-acb2-b1c8fcc7ade4/artifacts/34 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8604]
+INFO:     Started server process [8625]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:51379 (Press CTRL+C to quit)
+INFO:     127.0.0.1:51409 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51410 - "GET /api/projects/802387b7-7d69-4e96-acb2-b1c8fcc7ade4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51410 - "GET /api/projects/802387b7-7d69-4e96-acb2-b1c8fcc7ade4/artifacts/34 HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8625]
